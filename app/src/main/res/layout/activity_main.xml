@@ -24,11 +24,21 @@
         android:layout_height="wrap_content"
         android:text="Dodaj kontakt" />
 
+
     <TextView
-        android:id="@+id/contactsDisplay"
+        android:id="@+id/emptyView"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:paddingTop="16dp"
-        android:textSize="16sp" />
+        android:gravity="center"
+        android:padding="16dp"
+        android:text="Brak kontaktów. Dodaj pierwszy!"
+        android:visibility="gone" />
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/contactsRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
 
 </LinearLayout>
